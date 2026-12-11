@@ -1,0 +1,1294 @@
+{
+ "parts": [
+  {
+   "name": "lid",
+   "color": "#d8dadd",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    330.0
+   ],
+   "callout": 1,
+   "hero_only": false,
+   "printable": true,
+   "file": "parts/lid.stl"
+  },
+  {
+   "name": "base",
+   "color": "#2a2d33",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": 2,
+   "hero_only": false,
+   "printable": true,
+   "file": "parts/base.stl"
+  },
+  {
+   "name": "bay_panel",
+   "color": "#f26b1d",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -170.0,
+    0.0
+   ],
+   "callout": 3,
+   "hero_only": false,
+   "printable": true,
+   "file": "parts/bay_panel.stl"
+  },
+  {
+   "name": "display_glass",
+   "color": "#0d0f12",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    27.68116419851937,
+    276.7669919259243
+   ],
+   "callout": 4,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/display_glass.stl"
+  },
+  {
+   "name": "display_pcb",
+   "color": "#b8322a",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    27.68116419851937,
+    276.7669919259243
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/display_pcb.stl"
+  },
+  {
+   "name": "display_header",
+   "color": "#111111",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    27.68116419851937,
+    276.7669919259243
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/display_header.stl"
+  },
+  {
+   "name": "scanner_body",
+   "color": "#3b3f46",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    27.68116419851937,
+    276.7669919259243
+   ],
+   "callout": 5,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/scanner_body.stl"
+  },
+  {
+   "name": "scanner_window",
+   "color": "#0b1620",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    27.68116419851937,
+    276.7669919259243
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/scanner_window.stl"
+  },
+  {
+   "name": "scanner_pcb",
+   "color": "#1f6f3f",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    27.68116419851937,
+    276.7669919259243
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/scanner_pcb.stl"
+  },
+  {
+   "name": "scanner_leds",
+   "color": "#fff8e0",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    27.68116419851937,
+    276.7669919259243
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/scanner_leds.stl"
+  },
+  {
+   "name": "scanner_aim",
+   "color": "#ff2a2a",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    27.68116419851937,
+    276.7669919259243
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/scanner_aim.stl"
+  },
+  {
+   "name": "scanner_cover",
+   "color": "#3a4a58",
+   "opacity": 0.55,
+   "explode": [
+    0.0,
+    -12.917876625975707,
+    354.84207043456865
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": true,
+   "file": "parts/scanner_cover.stl"
+  },
+  {
+   "name": "estop_ring",
+   "color": "#ffc61a",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -10.14976020612377,
+    349.5187696271611
+   ],
+   "callout": 6,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/estop_ring.stl"
+  },
+  {
+   "name": "estop_cap",
+   "color": "#d6262b",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -20.760873148889527,
+    369.92475605555677
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/estop_cap.stl"
+  },
+  {
+   "name": "estop_body",
+   "color": "#8e9297",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    25.37440051530942,
+    281.20307593209725
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/estop_body.stl"
+  },
+  {
+   "name": "lightpipe_1",
+   "color": "#2fb5ff",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    40.0,
+    305.0
+   ],
+   "callout": 7,
+   "hero_only": false,
+   "printable": true,
+   "file": "parts/lightpipe_1.stl"
+  },
+  {
+   "name": "lightpipe_2",
+   "color": "#38d27a",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    40.0,
+    305.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": true,
+   "file": "parts/lightpipe_2.stl"
+  },
+  {
+   "name": "lightpipe_3",
+   "color": "#f2f2f2",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    40.0,
+    305.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": true,
+   "file": "parts/lightpipe_3.stl"
+  },
+  {
+   "name": "lightpipe_4",
+   "color": "#ffb000",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    40.0,
+    305.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": true,
+   "file": "parts/lightpipe_4.stl"
+  },
+  {
+   "name": "led_strip",
+   "color": "#f4f4f4",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    70.0,
+    305.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/led_strip.stl"
+  },
+  {
+   "name": "led_chips",
+   "color": "#ffe9a8",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    70.0,
+    305.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/led_chips.stl"
+  },
+  {
+   "name": "balance_pcb",
+   "color": "#16683a",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -70.0,
+    0.0
+   ],
+   "callout": 8,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/balance_pcb.stl"
+  },
+  {
+   "name": "balance_ads1115",
+   "color": "#1b4fa8",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -70.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/balance_ads1115.stl"
+  },
+  {
+   "name": "balance_parts",
+   "color": "#141414",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -70.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/balance_parts.stl"
+  },
+  {
+   "name": "xt60_sockets",
+   "color": "#f4c20d",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -120.0,
+    0.0
+   ],
+   "callout": 9,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/xt60_sockets.stl"
+  },
+  {
+   "name": "xt60_brass",
+   "color": "#c9a03c",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -120.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/xt60_brass.stl"
+  },
+  {
+   "name": "jst_xh_sockets",
+   "color": "#efe9d6",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -120.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/jst_xh_sockets.stl"
+  },
+  {
+   "name": "ntc_jacks",
+   "color": "#1a1a1a",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -120.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/ntc_jacks.stl"
+  },
+  {
+   "name": "ntc_nuts",
+   "color": "#c0c4c8",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -120.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/ntc_nuts.stl"
+  },
+  {
+   "name": "power_pcb",
+   "color": "#16683a",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -40.0,
+    60.0
+   ],
+   "callout": 10,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/power_pcb.stl"
+  },
+  {
+   "name": "power_black",
+   "color": "#151515",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -40.0,
+    60.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/power_black.stl"
+  },
+  {
+   "name": "power_fuses",
+   "color": "#f5c400",
+   "opacity": 0.9,
+   "explode": [
+    0.0,
+    -40.0,
+    60.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/power_fuses.stl"
+  },
+  {
+   "name": "power_metal",
+   "color": "#c3c7cc",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -40.0,
+    60.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/power_metal.stl"
+  },
+  {
+   "name": "power_ina226",
+   "color": "#6b3fa0",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -40.0,
+    60.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/power_ina226.stl"
+  },
+  {
+   "name": "power_terminals",
+   "color": "#2e8b3d",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -40.0,
+    60.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/power_terminals.stl"
+  },
+  {
+   "name": "power_busbar",
+   "color": "#c8763a",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    -40.0,
+    60.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/power_busbar.stl"
+  },
+  {
+   "name": "psu",
+   "color": "#b9bec4",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    65.0
+   ],
+   "callout": 11,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/psu.stl"
+  },
+  {
+   "name": "psu_terminal",
+   "color": "#1e1e1e",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    65.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/psu_terminal.stl"
+  },
+  {
+   "name": "psu_screws",
+   "color": "#d8d8d8",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    65.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/psu_screws.stl"
+  },
+  {
+   "name": "psu_label",
+   "color": "#eef0f2",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    65.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/psu_label.stl"
+  },
+  {
+   "name": "heatsink",
+   "color": "#aeb4bb",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    65.0
+   ],
+   "callout": 12,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/heatsink.stl"
+  },
+  {
+   "name": "load_resistors",
+   "color": "#d4a73a",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    95.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/load_resistors.stl"
+  },
+  {
+   "name": "load_tabs",
+   "color": "#cfd2d6",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    95.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/load_tabs.stl"
+  },
+  {
+   "name": "fan_frames",
+   "color": "#1d1f22",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    80.0,
+    0.0
+   ],
+   "callout": 16,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/fan_frames.stl"
+  },
+  {
+   "name": "fan_rotors",
+   "color": "#2b2e33",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    80.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/fan_rotors.stl"
+  },
+  {
+   "name": "midplate",
+   "color": "#5b6470",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    140.0
+   ],
+   "callout": 13,
+   "hero_only": false,
+   "printable": true,
+   "file": "parts/midplate.stl"
+  },
+  {
+   "name": "dcdc_body",
+   "color": "#2c3036",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    195.0
+   ],
+   "callout": 14,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/dcdc_body.stl"
+  },
+  {
+   "name": "dcdc_bezel",
+   "color": "#121315",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    195.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/dcdc_bezel.stl"
+  },
+  {
+   "name": "dcdc_lcd",
+   "color": "#2a6fb0",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    195.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/dcdc_lcd.stl"
+  },
+  {
+   "name": "dcdc_knob",
+   "color": "#9aa0a6",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    195.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/dcdc_knob.stl"
+  },
+  {
+   "name": "dcdc_buttons",
+   "color": "#303030",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    195.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/dcdc_buttons.stl"
+  },
+  {
+   "name": "ctrl_standoffs",
+   "color": "#c9a03c",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    200.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/ctrl_standoffs.stl"
+  },
+  {
+   "name": "ctrl_pcb",
+   "color": "#1d2733",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    225.0
+   ],
+   "callout": 15,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/ctrl_pcb.stl"
+  },
+  {
+   "name": "ctrl_black",
+   "color": "#141414",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    225.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/ctrl_black.stl"
+  },
+  {
+   "name": "ctrl_metal",
+   "color": "#c7cbd0",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    225.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/ctrl_metal.stl"
+  },
+  {
+   "name": "ctrl_terminals",
+   "color": "#2e8b3d",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    225.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/ctrl_terminals.stl"
+  },
+  {
+   "name": "ctrl_jst",
+   "color": "#efe9d6",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    225.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/ctrl_jst.stl"
+  },
+  {
+   "name": "ctrl_antenna",
+   "color": "#1b4fa8",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    225.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/ctrl_antenna.stl"
+  },
+  {
+   "name": "iec_inlet",
+   "color": "#151617",
+   "opacity": 1.0,
+   "explode": [
+    -80.0,
+    0.0,
+    0.0
+   ],
+   "callout": 17,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/iec_inlet.stl"
+  },
+  {
+   "name": "iec_blades",
+   "color": "#c7cbd0",
+   "opacity": 1.0,
+   "explode": [
+    -80.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/iec_blades.stl"
+  },
+  {
+   "name": "iec_switch",
+   "color": "#d6262b",
+   "opacity": 1.0,
+   "explode": [
+    -80.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/iec_switch.stl"
+  },
+  {
+   "name": "usbc_flange",
+   "color": "#151617",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    80.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/usbc_flange.stl"
+  },
+  {
+   "name": "usbc_shell",
+   "color": "#c7cbd0",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    80.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/usbc_shell.stl"
+  },
+  {
+   "name": "screws",
+   "color": "#55595f",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    -80.0
+   ],
+   "callout": 18,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/screws.stl"
+  },
+  {
+   "name": "inserts",
+   "color": "#c9a03c",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    290.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/inserts.stl"
+  },
+  {
+   "name": "feet",
+   "color": "#101010",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    -40.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/feet.stl"
+  },
+  {
+   "name": "batA_body",
+   "color": "#1b1c1f",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": 19,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/batA_body.stl"
+  },
+  {
+   "name": "batA_band",
+   "color": "#f26b1d",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/batA_band.stl"
+  },
+  {
+   "name": "batA_label",
+   "color": "#ffffff",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/batA_label.stl"
+  },
+  {
+   "name": "batA_wire_red",
+   "color": "#d42a2a",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/batA_wire_red.stl"
+  },
+  {
+   "name": "batA_wire_blk",
+   "color": "#1a1a1a",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/batA_wire_blk.stl"
+  },
+  {
+   "name": "batA_plug",
+   "color": "#f4c20d",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": false,
+   "printable": false,
+   "file": "parts/batA_plug.stl"
+  },
+  {
+   "name": "batB_body",
+   "color": "#1b1c1f",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": true,
+   "printable": false,
+   "file": "parts/batB_body.stl"
+  },
+  {
+   "name": "batB_band",
+   "color": "#f26b1d",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": true,
+   "printable": false,
+   "file": "parts/batB_band.stl"
+  },
+  {
+   "name": "batB_label",
+   "color": "#ffffff",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": true,
+   "printable": false,
+   "file": "parts/batB_label.stl"
+  },
+  {
+   "name": "batB_plug",
+   "color": "#f4c20d",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": true,
+   "printable": false,
+   "file": "parts/batB_plug.stl"
+  },
+  {
+   "name": "batB_xh",
+   "color": "#efe9d6",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": true,
+   "printable": false,
+   "file": "parts/batB_xh.stl"
+  },
+  {
+   "name": "batB_wire_red",
+   "color": "#d42a2a",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": true,
+   "printable": false,
+   "file": "parts/batB_wire_red.stl"
+  },
+  {
+   "name": "batB_wire_blk",
+   "color": "#1a1a1a",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": true,
+   "printable": false,
+   "file": "parts/batB_wire_blk.stl"
+  },
+  {
+   "name": "batB_bal",
+   "color": "#e9e9e9",
+   "opacity": 1.0,
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "callout": null,
+   "hero_only": true,
+   "printable": false,
+   "file": "parts/batB_bal.stl"
+  }
+ ],
+ "decals": [
+  {
+   "name": "labelA",
+   "image": "label_B015.png",
+   "explode": "batA",
+   "corners": [
+    [
+     -102.0,
+     2.399034230538339,
+     174.09849506242304
+    ],
+    [
+     -74.0,
+     2.399034230538339,
+     174.09849506242304
+    ],
+    [
+     -74.0,
+     -22.44303620403032,
+     161.18061843644733
+    ],
+    [
+     -102.0,
+     -22.44303620403032,
+     161.18061843644733
+    ]
+   ],
+   "explode_vec": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "labelB",
+   "image": "label_B007.png",
+   "explode": "batB",
+   "corners": [
+    [
+     -126.0,
+     -84.0,
+     33.2
+    ],
+    [
+     -126.0,
+     -112.0,
+     33.2
+    ],
+    [
+     -98.0,
+     -112.0,
+     33.2
+    ],
+    [
+     -98.0,
+     -84.0,
+     33.2
+    ]
+   ],
+   "explode_vec": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "screen",
+   "image": "ui_screen.png",
+   "explode": "display",
+   "corners": [
+    [
+     51.0,
+     16.651994699011873,
+     71.90886389622241
+    ],
+    [
+     125.0,
+     16.651994699011873,
+     71.90886389622241
+    ],
+    [
+     125.0,
+     60.12561795950703,
+     94.5151479916799
+    ],
+    [
+     51.0,
+     60.12561795950703,
+     94.5151479916799
+    ]
+   ],
+   "explode_vec": [
+    0.0,
+    27.68116419851937,
+    276.7669919259243
+   ]
+  }
+ ],
+ "beam": {
+  "src": [
+   [
+    -102.0,
+    27.954426973299622,
+    77.26765337567934
+   ],
+   [
+    -74.0,
+    27.954426973299622,
+    77.26765337567934
+   ],
+   [
+    -74.0,
+    42.14989579305315,
+    84.64929716195118
+   ],
+   [
+    -102.0,
+    42.14989579305315,
+    84.64929716195118
+   ]
+  ],
+  "dst": [
+   [
+    -102.0,
+    2.399034230538339,
+    174.09849506242304
+   ],
+   [
+    -74.0,
+    2.399034230538339,
+    174.09849506242304
+   ],
+   [
+    -74.0,
+    -22.44303620403032,
+    161.18061843644733
+   ],
+   [
+    -102.0,
+    -22.44303620403032,
+    161.18061843644733
+   ]
+  ]
+ },
+ "callouts": {
+  "1": "Кришка корпусу (PETG/ASA, 3D-друк)",
+  "2": "Основа корпусу (3D-друк)",
+  "3": "Передня панель (місця під 4 канали)",
+  "4": "Сенсорний дисплей 3.5\" ILI9488",
+  "5": "QR-сканер GM65 + акрилове вікно",
+  "6": "Аварійна кнопка STOP",
+  "7": "Світловоди статусу + LED WS2812",
+  "8": "Плата балансування (ADS1115, оптрони)",
+  "9": "Роз'єми XT60, JST-XH 2–6S, NTC",
+  "10": "Силова плата: запобіжники, MOSFET-ключі",
+  "11": "Блок живлення 24 В / 200 Вт",
+  "12": "Радіатор + 2 резистори розряду 50 Вт",
+  "13": "Внутрішня монтажна плита (3D-друк)",
+  "14": "DC-DC SK120X: 2 у MVP, місця під 4",
+  "15": "Контролер ESP32-S3 + microSD",
+  "16": "Вентилятор 40 мм",
+  "17": "Мережевий роз'єм IEC з вимикачем, USB-C",
+  "18": "Гвинти M3, латунні вставки, ніжки",
+  "19": "Акумулятор з QR-міткою"
+ },
+ "dims": {
+  "W": 320.0,
+  "D": 220.0,
+  "H": 105.0
+ }
+}

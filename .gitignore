@@ -1,0 +1,4 @@
+__pycache__/
+cad/out/parts/
+cad/out/*.glb
+cad/out/tex/

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LiPo ID — розумна зарядна станція</title>
+<style>
+:root{--bg:#fff;--ink:#16181d;--mut:#5b6470;--pan:#f2f3f5;--line:#e1e4e8;--or:#f26b1d;--gr:#2a2d33}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 14px}h2{font-size:30px;margin:0 0 16px}h3{margin:0 0 6px}
+p{max-width:72ch}.hero{background:var(--gr);color:#fff}.hero p{color:#c9ced5}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center}
+img,video{width:100%;display:block;border-radius:12px;background:#fff}
+.kpi{display:flex;flex-wrap:wrap;gap:24px;margin-top:20px}.kpi b{display:block;font-size:26px}.kpi span{font-size:14px;color:#aab2bc}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}figure{margin:0}figcaption{font-size:14px;color:var(--mut);margin-top:6px}
+.alt{background:var(--pan)}table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{text-align:right;white-space:nowrap}tfoot td{font-weight:800}.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:800px){.grid,.two{grid-template-columns:1fr}}
+</style></head><body>
+<header class="band hero"><div class="wrap grid"><div>
+<h1>LiPo ID: зарядна станція, яка впізнає акумулятор за QR-кодом</h1>
+<p>Піднесіть батарею до сканера, і станція сама вибере профіль, канал і режим, а потім запише цикл, внутрішній опір і стан здоров'я. Працює з будь-якими LiPo, без чипів у батареях.</p>
+<div class="kpi"><div><b>2 × 100 Вт</b><span>канали 1–6S, корпус під 4</span></div><div><b>1 грн</b><span>QR-мітка на батарею</span></div><div><b>$246</b><span>бюджет MVP</span></div></div></div>
+<img src="img/01_hero.jpg" alt="3D-рендер станції LiPo ID"></div></header>
+<section class="band"><div class="wrap two"><div><h2>Проблема</h2><p>У кожного FPV-пілота, аеромоделіста чи підрозділу, що працює з дронами, десятки однакових на вигляд LiPo-акумуляторів: 1S, 4S, 6S, LiPo і LiHV. Звичайний зарядний пристрій не знає, яку батарею до нього під&#x27;єднали. Людина щоразу вручну вибирає кількість банок, тип і струм, а одна помилка (наприклад, профіль LiHV для звичайної LiPo) призводить до здуття або пожежі. Ніхто не веде облік: скільки циклів пройшла батарея, як росте її внутрішній опір, скільки днів вона лежить повністю зарядженою (це головна причина деградації). У результаті «втомлені» батареї падають у польоті, а справні передчасно викидають.</p>
+<p>Готові «розумні» рішення є лише у фірмових батарей із вбудованим чипом (Spektrum Smart, ISDT BattGo). Вони дорогі і не працюють з акумуляторами, які вже є в людей. Для звичайних батарей, що коштують 15–40 $, рішення немає.</p>
+<p>Кому допоможе: FPV-пілотам і школам пілотування, волонтерським майстерням, підрозділам, де щодня заряджають десятки батарей, а також моделістам і гуртківцям.</p></div><div><h2>Як працює</h2><p>На кожну батарею клеїмо QR-мітку за 1 гривню: станція генерує аркуш міток, який друкується на звичайному принтері на самоклейці. Мітка містить ID батареї та її профіль (кількість банок, ємність, хімію).</p>
+<ol>
+<li>Користувач підносить батарею до сканера, і станція миттєво впізнає її: B-007, 4S 1500 мА·год LiPo, 87 циклів.</li>
+<li>Пропонує вільний канал, підсвічує його та сама вибирає режим: заряд, зберігання (3.80–3.85 В на банку) або попередження.</li>
+<li>Під час заряду вимірює напругу кожної банки, балансує їх і рахує внутрішній опір за стрибком струму.</li>
+<li>Веде історію кожної батареї: цикли, опір, розбаланс, «стан здоров&#x27;я» у відсотках. Повідомляє в Telegram, коли заряд завершено, а батарею, що лежить повною понад 3 дні, автоматично переводить у режим зберігання.</li>
+<li>Попереджає: «опір B-031 зріс до 14 мОм, рекомендовано списати».</li>
+</ol>
+<p>Усередині 2 незалежні канали по 100 Вт (1–6S) на готових керованих DC-DC модулях, контролер ESP32-S3, сенсорний екран, QR-сканер, розряд на резистори для режиму зберігання, датчики температури та аварійна кнопка STOP. Корпус розрахований на 4 канали, тож для розширення достатньо додати ще два модулі. Корпус друкується на 3D-принтері. Веб-інтерфейс відкривається з телефона через Wi-Fi.</p></div></div></section>
+<section class="band alt"><div class="wrap"><h2>3D-модель</h2>
+<img src="img/05_exploded.jpg" alt="Рознесений вигляд з пронумерованими вузлами">
+<p>Модель параметрична (Python + CadQuery). Корпус 320 × 220 × 105 мм з PETG, для принтерів зі столом до 220 мм є половинки деталей. Корпус розрахований на 4 канали: у MVP встановлено 2 модулі заряду, ще 2 місця зарезервовані для розширення.</p>
+<div class="gal"><figure><img src="img/04_internals.jpg" alt=""><figcaption>Без кришки: місця під 4 модулі заряду (у MVP 2), контролер, силова плата, блок живлення</figcaption></figure>
+<figure><img src="img/02_front.jpg" alt=""><figcaption>Спереду: місця під 4 канали з XT60, балансним роз'ємом і датчиком температури</figcaption></figure>
+<figure><img src="img/03_rear.jpg" alt=""><figcaption>Ззаду: вентилятор, USB-C, мережевий роз'єм з вимикачем</figcaption></figure>
+<figure><img src="img/ui.jpg" alt=""><figcaption>Екран: стан каналів, опір і здоров'я батареї</figcaption></figure></div>
+<h3 style="margin-top:24px">Анімація збирання</h3><video src="img/assembly.mp4" controls muted loop playsinline preload="metadata"></video></div></section>
+<section class="band"><div class="wrap two"><div><h2>Чим відрізняється</h2><ul>
+<li>ISDT, ToolkitRC, SkyRC: профіль щоразу вибирають вручну, історії батарей немає.</li>
+<li>Spektrum Smart, ISDT BattGo: працюють лише з фірмовими батареями з чипом.</li>
+<li>LiPo ID: будь-яка батарея, наклейка за 1 грн, автоматичний режим і облік.</li></ul></div>
+<div><h2>Безпека</h2><ul><li>Запобіжник і MOSFET-ключ на кожному каналі</li><li>Контроль кожної банки та температури NTC</li><li>Апаратна кнопка STOP вимикає всі канали</li><li>Ліміт загальної потужності 190 Вт, заряд у вогнетривких сумках</li></ul></div></div></section>
+<section class="band alt"><div class="wrap"><h2>Кошторис MVP: $246</h2><p>Орієнтовні ціни на грудень 2026. 3D-принтери й паяльники в команди вже є.</p>
+<div style="overflow-x:auto"><table><thead><tr><th>Компонент</th><th>К-сть</th><th>Сума</th><th>Навіщо</th></tr></thead><tbody><tr><td>ESP32-S3-DevKitC-1 N16R8</td><td class=n>1</td><td class=n>$9</td><td>Головний контролер; Wi-Fi; веб-інтерфейс; Telegram</td></tr><tr><td>Сенсорний дисплей 3.5&quot; SPI ILI9488 480×320</td><td class=n>1</td><td class=n>$13</td><td>Інтерфейс станції</td></tr><tr><td>QR-сканер GM65 (UART)</td><td class=n>1</td><td class=n>$16</td><td>Зчитування QR-мітки акумулятора</td></tr><tr><td>DC-DC XY-SK120X 6–36 В 6 А 120 Вт (Modbus)</td><td class=n>2</td><td class=n>$34</td><td>Керований CC/CV заряд кожного каналу; сам міряє напругу, струм і мА·год (окремі датчики струму не потрібні)</td></tr><tr><td>Блок живлення Mean Well LRS-200-24 (24 В 8.8 А)</td><td class=n>1</td><td class=n>$28</td><td>Живлення станції (2 × 100 Вт + логіка)</td></tr><tr><td>Модуль АЦП ADS1115 16 біт</td><td class=n>2</td><td class=n>$6</td><td>Напруга кожної банки 1–6S</td></tr><tr><td>Розширювач PCF8574 + оптрони PC817 + MOSFET AO3400 + резистори 2512</td><td class=n>1</td><td class=n>$5</td><td>Пасивне балансування банок</td></tr><tr><td>MOSFET-ключі виходу (захист від зворотного струму)</td><td class=n>2</td><td class=n>$4</td><td>Відключення акумулятора</td></tr><tr><td>Макетні плати + 1 замовлення плати балансування JLCPCB (5 шт.)</td><td class=n>1</td><td class=n>$15</td><td>Монтаж електроніки без складних власних плат</td></tr><tr><td>Радіатор + 2 резистори 50 Вт 10 Ом в алюмінії</td><td class=n>1</td><td class=n>$10</td><td>Розряд до режиму зберігання</td></tr><tr><td>Вентилятор 40 мм 24 В</td><td class=n>1</td><td class=n>$3</td><td>Охолодження</td></tr><tr><td>Роз&#x27;єм IEC C14 з вимикачем і запобіжником + USB-C подовжувач</td><td class=n>1</td><td class=n>$7</td><td>Мережа та прошивка</td></tr><tr><td>Роз&#x27;єми XT60, JST-XH 7P, NTC-датчики (на 2 канали)</td><td class=n>1</td><td class=n>$12</td><td>Підключення акумуляторів</td></tr><tr><td>Запобіжники ATO з тримачами, силіконовий дріт 14 AWG</td><td class=n>1</td><td class=n>$10</td><td>Силова частина</td></tr><tr><td>Аварійна кнопка 22 мм</td><td class=n>1</td><td class=n>$5</td><td>Миттєва зупинка всіх каналів</td></tr><tr><td>Стрічка WS2812, зумер, microSD 16 ГБ, DC-DC 24→5 В</td><td class=n>1</td><td class=n>$8</td><td>Індикація, журнал, живлення логіки</td></tr><tr><td>Філамент PETG 1.5 кг + прозорий PETG 0.3 кг</td><td class=n>1</td><td class=n>$20</td><td>Друк корпусу і світловодів</td></tr><tr><td>Гвинти M3, латунні вставки, гумові ніжки</td><td class=n>1</td><td class=n>$7</td><td>Збирання</td></tr><tr><td>Самоклейний папір A4 + прозора ламінуюча плівка</td><td class=n>1</td><td class=n>$6</td><td>QR-мітки друкуються на звичайному принтері</td></tr><tr><td>Вогнетривкі LiPo-сумки</td><td class=n>2</td><td class=n>$8</td><td>Безпечний заряд</td></tr><tr><td>Резерв на доставку та мито</td><td class=n>1</td><td class=n>$20</td><td></td></tr></tbody><tfoot><tr><td>Разом</td><td></td><td class=n>$246</td><td></td></tr></tfoot></table></div></div></section>
+<section class="band"><div class="wrap two"><div><h2>План на 6 тижнів</h2><ol>
+<li>Замовлення компонентів і плат, друк корпусу</li><li>Керування SK120X по Modbus, вимірювання банок</li><li>Сканер і база батарей, балансування, зберігання</li><li>Екран LVGL, веб-інтерфейс, Telegram</li><li>Збирання, тести безпеки, калібрування опору</li><li>Тести на 30+ батареях, відео, документація</li></ol></div>
+<div><h2>Коротко</h2><p>У FPV-пілота 20–50 однакових батарей, і зарядка не знає, яку під'єднали. Помилка профілю може закінчитися пожежею, а зношені батареї падають у польоті. «Розумні» батареї з чипом коштують дорого і не підходять до тих, що вже є.</p>
+<p><b>LiPo ID</b> впізнає будь-яку батарею за наклейкою за 1 грн, сам вибирає режим і веде картку кожної батареї: цикли, опір, здоров'я. Модель і кошторис готові, прототип зберемо за 6 тижнів.</p></div></div></section>
+<footer class="band alt"><div class="wrap"><small>LiPo ID · TechExplorers 2026</small></div></footer>
+</body></html>
